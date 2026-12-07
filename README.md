@@ -206,4 +206,7 @@ Signup → Login → Profile Setup (Name, Dept, College)
 ## Contributors
 -Vegiraju Mahaveer Varma
 -Sanikommu Jaswanth Reddy
+
+
+
 *Built with ❤️ using React, Flask, and scikit-learn*
