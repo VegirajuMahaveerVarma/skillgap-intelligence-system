@@ -203,5 +203,7 @@ Signup → Login → Profile Setup (Name, Dept, College)
 - SQLite database is auto-created on first backend run at `database/skillgap.db`.
 - Passwords are hashed with SHA-256 (no external auth libraries required).
 
-
+## Contributors
+-Vegiraju Mahaveer Varma
+-Sanikommu Jaswanth Reddy
 *Built with ❤️ using React, Flask, and scikit-learn*
